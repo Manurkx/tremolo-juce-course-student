@@ -61,7 +61,7 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Windows")
 endif()
 
 # Adds a plugin target.
-set(TREMOLO_PLUGIN_NAME "FOO")
+set(TREMOLO_PLUGIN_NAME "Tremolo Manurk")
 juce_add_plugin(
   TremoloCoursePlugin
   PRODUCT_NAME
